@@ -1,1 +1,1 @@
-*tildache* extends mustache with [tild extensions](tild-extensions).
+**tildache** extends mustache with [tild extensions](tild-extensions).
